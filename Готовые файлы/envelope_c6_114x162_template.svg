@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="297mm" height="420mm" viewBox="0 0 297 420" xml:lang="ru"
+     aria-labelledby="title description" font-family="Arial, DejaVu Sans, sans-serif">
+  <title id="title">Конверт 114 × 162 мм · развёртка</title>
+  <desc id="description">Цельная развёртка прямоугольного конверта. Ширина между боковыми сгибами 114 мм. Высота спинки и лицевой части по 162 мм. Красная линия обозначает рез, синий пунктир обозначает сгиб. Лист А3, масштаб 1:1.</desc>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="Фон листа">
+    <rect width="297" height="420" fill="#ffffff"/>
+  </g>
+  <g id="cut" inkscape:groupmode="layer" inkscape:label="Рез" fill="none" stroke="#bc3450" stroke-width=".27" stroke-linejoin="round">
+    <path id="cut-outline" transform="translate(91.5 50)"
+      d="M 0 0 H 44
+         C 44 5.164 49.82 9.35 57 9.35
+         C 64.18 9.35 70 5.164 70 0
+         H 114
+         C 122.505 0 129.4 5.014 129.4 11.2
+         V 150.8
+         C 129.4 156.986 122.505 162 114 162
+         C 110.44 167.9 108.75 172.7 108.75 178
+         V 324 H 70
+         C 70 318.836 64.18 314.65 57 314.65
+         C 49.82 314.65 44 318.836 44 324
+         H 5.25 V 178
+         C 5.25 172.7 3.56 167.9 0 162
+         C -8.505 162 -15.4 156.986 -15.4 150.8
+         V 11.2
+         C -15.4 5.014 -8.505 0 0 0 Z"/>
+  </g>
+  <g id="fold" inkscape:groupmode="layer" inkscape:label="Сгиб" fill="none" stroke="#3574a8" stroke-width=".24" stroke-dasharray="1.7 .85">
+    <path id="fold-left" d="M 91.5 50 V 212"/>
+    <path id="fold-right" d="M 205.5 50 V 212"/>
+    <path id="fold-bottom" d="M 91.5 212 H 205.5"/>
+  </g>
+  <g id="notes" inkscape:groupmode="layer" inkscape:label="Размеры и подписи" fill="#1e2732">
+    <text x="15" y="16.5" font-size="7.5" font-weight="700">Развёртка конверта</text>
+    <text x="15" y="23.8" font-size="3.35" fill="#475e6d">Прямоугольный C6</text>
+    <text x="282" y="16" text-anchor="end" font-size="7.3" font-weight="700">114 × 162 мм</text>
+    <text x="282" y="23.8" text-anchor="end" font-size="3.25" fill="#475e6d">Ширина × высота в сборе</text>
+    <path d="M 15 31 H 282" fill="none" stroke="#ced8dc" stroke-width=".25"/>
+
+    <g fill="#475e6d" font-size="3.15" font-weight="700" text-anchor="middle">
+      <path d="M 91.5 43 H 205.5 M 91.5 40.8 V 47 M 205.5 40.8 V 47
+               M 63 50 V 212 M 60.8 50 H 69 M 60.8 212 H 69" fill="none" stroke="#475e6d" stroke-width=".22"/>
+      <text x="148.5" y="40.5">114 мм</text>
+      <text x="57.5" y="131" transform="rotate(-90 57.5 131)">162 мм</text>
+    </g>
+    <text x="148.5" y="132.4" text-anchor="middle" font-size="4.25" font-weight="700">Спинка</text>
+    <text x="148.5" y="294.4" text-anchor="middle" font-size="4.25" font-weight="700">Лицевая часть</text>
+
+    <path d="M 15 387 H 282" fill="none" stroke="#ced8dc" stroke-width=".25"/>
+    <text x="15" y="398.2" font-size="3.8" font-weight="700">А3 · вертикально · 100 %</text>
+    <path d="M 123.6 397 H 136.6" fill="none" stroke="#bc3450" stroke-width=".27"/>
+    <text x="139.5" y="398.05" font-size="3.25" font-weight="700">Рез</text>
+    <path d="M 162 397 H 175" fill="none" stroke="#3574a8" stroke-width=".24" stroke-dasharray="1.7 .85"/>
+    <text x="177.9" y="398.05" font-size="3.25" font-weight="700">Сгиб</text>
+    <path id="scale-50" d="M 232 397 H 282" fill="none" stroke="#475e6d" stroke-width=".22"/>
+    <path d="M 232 395.4 V 398.6 M 242 396.1 V 397.9 M 252 396.1 V 397.9
+             M 262 396.1 V 397.9 M 272 396.1 V 397.9 M 282 395.4 V 398.6"
+          fill="none" stroke="#475e6d" stroke-width=".22"/>
+    <text x="257" y="404.6" text-anchor="middle" fill="#475e6d" font-size="3.02">50 мм</text>
+  </g>
+</svg>
