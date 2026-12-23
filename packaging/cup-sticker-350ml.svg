@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="208.8mm" height="105.3570481mm" viewBox="0 0 208.8 105.3570481">
+  <title>Контур наклейки для стакана 350 мл</title>
+  <desc>Ширина по хордам верхней и нижней дуг 206,8 и 201,3 мм. Длина боковых сторон 102 мм.</desc>
+  <path id="cut-outline" d="M 1 2.3941259 A 3835.2 3835.2 0 0 1 207.8 2.3941259 L 205.05 104.3570481 A 3733.2 3733.2 0 0 0 3.75 104.3570481 Z" fill="none" stroke="#000000" stroke-width="0.15" stroke-linejoin="round"/>
+</svg>
