@@ -6,6 +6,8 @@
 
 [Скачать весь комплект](https://codeload.github.com/sofiakovalenskaya/sandbox/zip/refs/heads/lautrec-8k)
 
+[Читать выступление с картинками на GitHub](Talk.md)
+
 ## Каталог
 
 
